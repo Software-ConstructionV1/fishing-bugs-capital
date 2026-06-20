@@ -1,0 +1,19 @@
+current directory: /home/menna/fishing-bugs-capital/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+/home/menna/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /home/menna/fishing-bugs-capital/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260620-109593-buxkrz sitelibdir\=./.gem.20260620-109593-buxkrz clean
+
+current directory: /home/menna/fishing-bugs-capital/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260620-109593-buxkrz sitelibdir\=./.gem.20260620-109593-buxkrz
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /home/menna/fishing-bugs-capital/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260620-109593-buxkrz sitelibdir\=./.gem.20260620-109593-buxkrz install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20260620-109593-buxkrz/erb
+
+current directory: /home/menna/fishing-bugs-capital/vendor/bundle/ruby/3.2.0/gems/erb-6.0.2/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20260620-109593-buxkrz sitelibdir\=./.gem.20260620-109593-buxkrz clean
