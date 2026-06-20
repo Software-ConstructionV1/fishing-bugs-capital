@@ -1,5 +1,5 @@
 class UsersController < ApplicationController
-  def show
-    @users = "You've done it!"
+  def index
+    render plain: "Users endpoint is working perfectly!"
   end
 end
